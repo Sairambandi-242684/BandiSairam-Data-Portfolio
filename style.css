@@ -1,0 +1,346 @@
+:root {
+    --primary-color: #007bff; /* A clean blue for data emphasis */
+    --secondary-color: #343a40; /* Dark gray for text */
+    --background-color: #f8f9fa; /* Light background */
+    --card-background: #ffffff;
+    --font-main: 'Inter', sans-serif;
+    --font-mono: 'Roboto Mono', monospace;
+}
+
+/* Base Styles */
+body {
+    font-family: var(--font-main);
+    color: var(--secondary-color);
+    background-color: var(--background-color);
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    overflow-x: hidden; /* Prevent horizontal scroll from animations */
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.section-padding {
+    padding: 80px 0;
+}
+
+h1, h2, h3 {
+    font-family: var(--font-main);
+    font-weight: 700;
+    color: var(--secondary-color);
+}
+
+h1 { font-size: 3.5rem; }
+h2 { font-size: 2.5rem; border-bottom: 3px solid var(--primary-color); padding-bottom: 10px; margin-bottom: 40px; }
+h3 { font-size: 1.75rem; }
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    padding: 10px 25px;
+    margin-right: 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: all 0.3s ease;
+}
+
+.btn {
+    background-color: var(--primary-color);
+    color: white;
+    border: 2px solid var(--primary-color);
+}
+.btn:hover {
+    background-color: #0056b3;
+    transform: translateY(-2px);
+}
+.secondary {
+    background-color: transparent;
+    color: var(--primary-color);
+}
+.secondary:hover {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+/* Header/Hero Section */
+#hero {
+    background: #e9ecef;
+    text-align: center;
+    padding: 120px 0 80px;
+    position: relative;
+    overflow: hidden; 
+}
+
+#hero h1 {
+    color: var(--primary-color);
+    font-size: 4.5rem;
+    margin-bottom: 10px;
+}
+
+#hero h2 {
+    font-family: var(--font-mono);
+    color: #6c757d;
+    font-size: 1.5rem;
+    margin-top: 0;
+    border: none;
+    padding-bottom: 0;
+}
+
+/* Profile Photo Styling */
+.profile-photo-container {
+    margin-bottom: 30px;
+    display: flex;
+    justify-content: center;
+}
+
+.profile-photo {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%; /* Makes it circular */
+    object-fit: cover;
+    border: 5px solid var(--primary-color);
+    box-shadow: 0 0 0 10px rgba(0, 123, 255, 0.1); /* Subtle ring effect */
+}
+
+/* Metrics Grid */
+.metrics-grid {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin: 40px 0;
+}
+
+.metric {
+    background: var(--card-background);
+    padding: 20px 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    min-width: 250px;
+    transition: transform 0.3s ease;
+}
+.metric:hover {
+    transform: translateY(-5px);
+}
+
+.animated-number {
+    font-family: var(--font-mono);
+    font-size: 3rem;
+    color: var(--primary-color);
+    display: block;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.summary-text {
+    max-width: 800px;
+    margin: 0 auto 40px;
+    font-size: 1.15rem;
+}
+
+/* Project Cards */
+.project-card {
+    background: var(--card-background);
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    margin-bottom: 30px;
+    border-left: 5px solid var(--primary-color);
+    transition: all 0.3s ease;
+}
+.project-card:hover {
+    box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+
+.tech-stack {
+    font-family: var(--font-mono);
+    color: #6c757d;
+    font-size: 0.9rem;
+    margin-top: -10px;
+    margin-bottom: 15px;
+}
+
+/* Visualization Mockups */
+.visualization-mockup {
+    background: #f1f1f1;
+    padding: 20px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+.viz-caption {
+    font-style: italic;
+    font-size: 0.9rem;
+    color: #6c757d;
+    margin-top: 10px;
+}
+
+/* Project 1: Heatmap Simulation */
+.heatmap-container {
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+}
+.heatmap {
+    width: 45%;
+    padding: 20px 10px;
+    color: white;
+    font-weight: 700;
+    border-radius: 4px;
+}
+.before { background: #dc3545; } 
+.after { background: #28a745; } 
+
+/* Project 2: Process Flow Simulation */
+.process-flow {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.step {
+    padding: 10px 15px;
+    border-radius: 4px;
+    font-weight: 700;
+}
+.manual { background: #ffc107; color: #343a40; }
+.automated { background: var(--primary-color); color: white; }
+.arrow { font-size: 2rem; margin: 0 10px; color: #6c757d; }
+
+/* Skill Bars (Animated Visualization) */
+.skill-group {
+    margin-bottom: 40px;
+}
+.skill-bar-container {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+.skill-bar-container p {
+    flex: 0 0 250px;
+    font-weight: 700;
+    margin: 0;
+    padding-right: 20px;
+}
+.skill-bar {
+    flex-grow: 1;
+    height: 15px;
+    background-color: #e9ecef;
+    border-radius: 7px;
+    overflow: hidden;
+}
+.skill-bar::before {
+    content: '';
+    display: block;
+    height: 100%;
+    background-color: var(--primary-color);
+    border-radius: 7px;
+    width: 0; 
+    transition: width 1.5s ease-out; 
+}
+
+/* JavaScript Class to Trigger Animation */
+.skill-bar.animate::before {
+    /* Width is set dynamically by JS based on data-level */
+}
+
+
+/* Experience & Education */
+.job-card {
+    margin-bottom: 20px;
+    padding: 15px;
+    border-left: 3px solid #6c757d;
+}
+.job-card h3 { margin-top: 0; }
+.dates { font-family: var(--font-mono); color: var(--primary-color); margin-top: -10px; }
+
+.cert-list {
+    list-style: none;
+    padding: 0;
+    font-size: 1.1rem;
+}
+.cert-list li {
+    margin-bottom: 10px;
+    padding-left: 20px;
+    position: relative;
+}
+.cert-list li::before {
+    content: "🚀"; 
+    position: absolute;
+    left: 0;
+}
+
+/* Footer */
+footer {
+    background: var(--secondary-color);
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    font-family: var(--font-mono);
+    font-size: 0.9rem;
+}
+
+/* Scroll Motion Effects (Initial Hidden States) */
+/* Base class for all scroll-animated elements */
+.motion-element {
+    opacity: 0;
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+/* Specific motion styles (transform is applied initially) */
+.slide-in-bottom {
+    transform: translateY(30px);
+}
+.slide-in-top {
+    transform: translateY(-30px);
+}
+.slide-in-left {
+    transform: translateX(-50px);
+}
+.slide-in-right {
+    transform: translateX(50px);
+}
+/* Fade-in elements don't need initial transform */
+.fade-in {
+    /* Only opacity change */
+}
+
+/* JavaScript Class to Trigger Animation (Final Visible State) */
+.motion-element.visible {
+    opacity: 1;
+    transform: translate(0, 0); /* Move back to original position */
+}
+
+
+/* Media Queries for Responsiveness */
+@media (max-width: 992px) {
+    .metrics-grid {
+        flex-wrap: wrap;
+    }
+    .metric {
+        min-width: 45%;
+    }
+    h1 { font-size: 3rem; }
+    h2 { font-size: 2rem; }
+}
+
+@media (max-width: 768px) {
+    .metrics-grid {
+        flex-direction: column;
+        gap: 20px;
+    }
+    .metric {
+        min-width: 100%;
+    }
+    .skill-bar-container {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .skill-bar-container p {
+        flex: auto;
+        padding-bottom: 5px;
+    }
+}
